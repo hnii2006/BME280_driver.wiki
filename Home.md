@@ -23,6 +23,12 @@ Confirm that BME280 device is connected.
 60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
 70: -- -- -- -- -- -- 76 -- 
 ```
+-- Require wiringPI
+```
+    $ git clone https://git.drogon.net/wiringPi
+    $ cd wiringPi
+    $ ./build
+```
 - How to install
 ```
     $ git clone https://github.com/hnii2006/BME280_driver/
