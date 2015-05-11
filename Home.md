@@ -23,7 +23,7 @@ Confirm that BME280 device is connected.
 60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
 70: -- -- -- -- -- -- 76 -- 
 ```
--- Require wiringPI
+Require wiringPI lib.
 ```
     $ git clone https://git.drogon.net/wiringPi
     $ cd wiringPi
